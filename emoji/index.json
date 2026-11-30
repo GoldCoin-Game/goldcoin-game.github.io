@@ -1,0 +1,206 @@
+{
+  "legend": {
+    "id": "5434047113149296288",
+    "file": "legend.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "epic": {
+    "id": "5434133940208151600",
+    "file": "epic.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "rare": {
+    "id": "5433869069575006080",
+    "file": "rare.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "common": {
+    "id": "5433607098044786991",
+    "file": "common.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "limited": {
+    "id": "6082400416782356414",
+    "file": "limited.tgs",
+    "type": "animated",
+    "thumb": "limited_thumb.webp"
+  },
+  "astral": {
+    "id": "5454384964411894062",
+    "file": "astral.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "world_solo": {
+    "id": "5454379174795983406",
+    "file": "world_solo.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "diamond": {
+    "id": "5471952986970267163",
+    "file": "diamond.tgs",
+    "type": "animated",
+    "thumb": "diamond_thumb.webp"
+  },
+  "gold": {
+    "id": "5267193444790458285",
+    "file": "gold.tgs",
+    "type": "animated",
+    "thumb": "gold_thumb.webp"
+  },
+  "silver": {
+    "id": "5267067121212344111",
+    "file": "silver.tgs",
+    "type": "animated",
+    "thumb": "silver_thumb.webp"
+  },
+  "bronze": {
+    "id": "5266998599304104035",
+    "file": "bronze.tgs",
+    "type": "animated",
+    "thumb": "bronze_thumb.webp"
+  },
+  "warrior": {
+    "id": "5247071995455120223",
+    "file": "warrior.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "tank": {
+    "id": "5244793828837209138",
+    "file": "tank.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "mage": {
+    "id": "5244629026647086524",
+    "file": "mage.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "support": {
+    "id": "5247108884929224711",
+    "file": "support.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "ranger": {
+    "id": "5380043521514316925",
+    "file": "ranger.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "damage": {
+    "id": "5415927646854849647",
+    "file": "damage.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "crit": {
+    "id": "5373342608028352831",
+    "file": "crit.tgs",
+    "type": "animated",
+    "thumb": "crit_thumb.webp"
+  },
+  "crit_dmg": {
+    "id": "5373173798633752502",
+    "file": "crit_dmg.tgs",
+    "type": "animated",
+    "thumb": "crit_dmg_thumb.webp"
+  },
+  "dodge": {
+    "id": "5303024935306806470",
+    "file": "dodge.webm",
+    "type": "video",
+    "thumb": "dodge_thumb.webp"
+  },
+  "lives": {
+    "id": "5350615311840190427",
+    "file": "lives.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "sword": {
+    "id": "5935947980518460257",
+    "file": "sword.webm",
+    "type": "video",
+    "thumb": "sword_thumb.webp"
+  },
+  "shield": {
+    "id": "5465154440287757794",
+    "file": "shield.tgs",
+    "type": "animated",
+    "thumb": "shield_thumb.webp"
+  },
+  "heal": {
+    "id": "5778437579720367020",
+    "file": "heal.webm",
+    "type": "video",
+    "thumb": "heal_thumb.webp"
+  },
+  "mana": {
+    "id": "5463092727136661235",
+    "file": "mana.tgs",
+    "type": "animated",
+    "thumb": "mana_thumb.webp"
+  },
+  "fire": {
+    "id": "5424972470023104089",
+    "file": "fire.tgs",
+    "type": "animated",
+    "thumb": "fire_thumb.webp"
+  },
+  "block": {
+    "id": "5208491751639106607",
+    "file": "block.tgs",
+    "type": "animated",
+    "thumb": "block_thumb.webp"
+  },
+  "gc": {
+    "id": "5273740473893142625",
+    "file": "gc.webm",
+    "type": "video",
+    "thumb": "gc_thumb.webp"
+  },
+  "copy": {
+    "id": "5987635334945444280",
+    "file": "copy.tgs",
+    "type": "animated",
+    "thumb": "copy_thumb.webp"
+  },
+  "mythic": {
+    "id": "5219713504751165009",
+    "file": "mythic.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "artbox": {
+    "id": "5226953848949610498",
+    "file": "artbox.webp",
+    "type": "static",
+    "thumb": null
+  },
+  "raidwin": {
+    "id": "5089144476023128742",
+    "file": "raidwin.tgs",
+    "type": "animated",
+    "thumb": "raidwin_thumb.webp"
+  },
+  "shop": {
+    "id": "5400090058030075645",
+    "file": "shop.tgs",
+    "type": "animated",
+    "thumb": "shop_thumb.webp"
+  },
+  "ability": {
+    "id": "5219984220834804303",
+    "file": "ability.tgs",
+    "type": "animated",
+    "thumb": "ability_thumb.webp"
+  }
+}
